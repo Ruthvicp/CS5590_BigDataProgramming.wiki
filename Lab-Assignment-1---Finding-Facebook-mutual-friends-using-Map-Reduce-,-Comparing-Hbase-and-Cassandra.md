@@ -99,4 +99,16 @@ In Hbase as well, create a similar table to process the Netflix users data.
 
 ### Datasets & parameters
 
-The input data set for both cassandra and hbase can be found [Netflix data (here)](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Source/netflix.csv)
+The input data set for both cassandra and hbase can be found [here (Netflix data)](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Source/netflix.csv)
+
+### Evaluation
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/comparison.JPG)
+
+### Conclusion
+Cassandra Key characteristics involve High Availability, Minimal administration and No SPoF (Single Point of Failure) other side HBase is good for faster reading and writing the data with linear scalability.
+
+### References
+
+* https://www.educba.com/hbase-vs-cassandra/
+* https://www.linkedin.com/pulse/real-comparison-nosql-databases-hbase-cassandra-mongodb-sahu/
+* http://stevekrenzel.com/finding-friends-with-mapreduce
