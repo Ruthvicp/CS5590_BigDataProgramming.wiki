@@ -10,7 +10,8 @@
 This lab assignment deals with understanding the concepts of hadoop - map reduce and also implementing a map reduce algorithm to find the mutual friends concept. The second part deals with comparison of Hbase and Cassandra based on a use case and user own data set.
 
 ### Objective
-1. Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop
+1. Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop. 
+   Show your implementation through map-reduce diagram
 
 ### Approach
 
@@ -39,6 +40,23 @@ The input file for this can be found at https://github.com/Ruthvicp/CS5590_BigDa
 Hadoop map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation
 
 ### conclusion
+Representing the mutual friends problem using the map reduce diagram
 ![](https://camo.githubusercontent.com/eda57dee1ff844e17da9277ea7d392574e07ed2e/68747470733a2f2f707265766965772e6962622e636f2f695238726f512f6d61707265647563656469616772616d2e706e67)
 
+***
 
+
+### Objective
+2. No SQL comparison - Cassandra Vs Hbase
+
+### Introduction
+Consider the use case of Netflix. We create a Netflix users database model in order to find the users based on region, last activity of trial users, find the paid users and their favorite genre to provide recommendations to the user.
+
+### Objectives
+a)Consider netflix use case and use a simple data set. Describe the use case considered based on your assumptions, report the data set, its fields, datatype etc.
+
+b)Use HBase to implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important. 
+
+c)Use Cassandra to implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important.
+
+d)Compare Cassandra and HBase for your use case. Present a table with comparison of your use case being implemented in both NO SQL Systems. 
