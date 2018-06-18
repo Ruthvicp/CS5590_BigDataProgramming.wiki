@@ -10,8 +10,9 @@
 This lab assignment deals with understanding the concepts of hadoop - map reduce and also implementing a map reduce algorithm to find the mutual friends concept. The second part deals with comparison of Hbase and Cassandra based on a use case and user own data set.
 
 ### Objective
-1. Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop. 
-   Show your implementation through map-reduce diagram
+
+**1. Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop. 
+     Show your implementation through map-reduce diagram**
 
 ### Approach
 
@@ -46,8 +47,7 @@ Representing the mutual friends problem using the map reduce diagram
 ***
 
 
-### Objective
-2. No SQL comparison - Cassandra Vs Hbase
+### 2. No SQL comparison - Cassandra Vs Hbase
 
 ### Introduction
 Consider the use case of Netflix. We create a Netflix users database model in order to find the users based on region, last activity of trial users, find the paid users and their favorite genre to provide recommendations to the user.
