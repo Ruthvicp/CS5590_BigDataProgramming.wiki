@@ -86,3 +86,17 @@ In Hbase as well, create a similar table to process the Netflix users data.
 * Find trial end date of a new user
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/trailUser.JPG)
 
+**HBase Queries :** 
+
+* Find trial users
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/trialusers.JPG)
+
+* Find users who watched a particular movie on netflix
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/userActivity.JPG)
+
+* Find the region and other personal details of user
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/userCountry.JPG)
+
+### Datasets & parameters
+
+The input data set for both cassandra and hbase can be found [Netflix data (here)](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Source/netflix.csv)
