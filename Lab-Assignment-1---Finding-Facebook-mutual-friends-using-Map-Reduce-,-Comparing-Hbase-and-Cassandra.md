@@ -60,3 +60,29 @@ b)Use HBase to implement a Solution for the use case. Report at least 3 queries,
 c)Use Cassandra to implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important.
 
 d)Compare Cassandra and HBase for your use case. Present a table with comparison of your use case being implemented in both NO SQL Systems. 
+
+### Approach
+**Cassandra :** 
+Create a table in Cassandra to store the data set as shown below.
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/createTable.JPG)
+
+**Hbase :** 
+In Hbase as well, create a similar table to process the Netflix users data.
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/createTable.JPG)
+
+### Workflow
+**Cassandra Queries : **
+* Insert data 
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/InsertData.JPG)
+
+* Find inactive users
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/inactiveUser.JPG)
+
+* Find paid users
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/paidUsers.JPG)
+
+* Find trial end date of a new user
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/trailUser.JPG)
+
