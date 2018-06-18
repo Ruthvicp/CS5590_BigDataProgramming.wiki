@@ -30,3 +30,15 @@ Create a reducer class where the data is grouped based on the key values (A,B) o
 A main method which acts as a driver to set mapper and reducer class which takes the input and produces the output.
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/MutualFriend/main.JPG)
+
+### Data set and Parameter
+
+The input file for this can be found at https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Source/MutualFriend/Input3/demo.txt
+
+### Evaluation
+Hadoop map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation
+
+### conclusion
+![](https://camo.githubusercontent.com/eda57dee1ff844e17da9277ea7d392574e07ed2e/68747470733a2f2f707265766965772e6962622e636f2f695238726f512f6d61707265647563656469616772616d2e706e67)
+
+
