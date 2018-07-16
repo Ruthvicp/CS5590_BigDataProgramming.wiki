@@ -30,22 +30,18 @@ Then in map phase find the mutual friends of two people. Group them based on the
 
 Create a mapper class as shown in the code snippet below. Each line of the input file is split based on "<Space>". Then its length is computed = 2, where the first part is source or base user and the rest of the split is considered as list of friends of the user. Then the keys are prepared as (A,B) or (B,A) based on the integer values of A & B in the input.
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/MutualFriend/map.JPG)
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/MF_code.JPG)
 
 Create a reducer class where the data is grouped based on the key values (A,B) or (B,C) and their list of friends as produced. Then finally reduced to find the mutual friends of (A,B). 
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/MutualFriend/reduce.JPG)
-
 A main method which acts as a driver to set mapper and reducer class which takes the input and produces the output.
-
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/MutualFriend/main.JPG)
 
 ### Data set and Parameter
 
-The input file for this can be found at https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Source/MutualFriend/Input3/demo.txt
+The input file for this can be found at https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Source/facebook_combined.txt
 
 ### Evaluation
-Hadoop map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation
+Map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation
 
 ### conclusion
 Representing the mutual friends problem using the map reduce diagram
@@ -54,23 +50,21 @@ Representing the mutual friends problem using the map reduce diagram
 ***
 
 
-### 2. No SQL comparison - Cassandra Vs Hbase
+### 2. RDD Vs Data Frame in PySpark
 
 ### Introduction
-Consider the use case of Netflix. We create a Netflix users database model in order to find the users based on region, last activity of trial users, find the paid users and their favorite genre to provide recommendations to the user.
+Consider the fifa dataset and perform certain operation and queries on RDD and DataFrame and find the comparison
 
 ### Objectives
-a)Consider netflix use case and use a simple data set. Describe the use case considered based on your assumptions, report the data set, its fields, datatype etc.
+a)Create spark data frame and change the StructType of the columns
 
-b)Use HBase to implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important. 
+b)Perform certain operation to find insights on the data frame
 
-c)Use Cassandra to implement a Solution for the use case. Report at least 3 queries, their input and output. The query’s relevance towards solving the use case is important.
-
-d)Compare Cassandra and HBase for your use case. Present a table with comparison of your use case being implemented in both NO SQL Systems. 
+c)comparing the RDD vs Data Frame using queries
 
 ### Approach
-**Cassandra :** 
-Create a table in Cassandra to store the data set as shown below.
+**RDD vs DataFrame :** 
+We perform similar queries on both of them to find the query and syntax complexity. Also we write sql queries on the spark DataFrame to get the same results
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/createTable.JPG)
 
