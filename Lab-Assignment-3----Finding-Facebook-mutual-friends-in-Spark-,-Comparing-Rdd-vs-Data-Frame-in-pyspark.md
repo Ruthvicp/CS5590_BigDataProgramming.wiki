@@ -136,10 +136,11 @@ I have used 1. WorldCupMatches.csv 2. WorldCups.csv
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q5.JPG)
 
 ### Conclusion
-Cassandra Key characteristics involve High Availability, Minimal administration and No SPoF (Single Point of Failure) other side HBase is good for faster reading and writing the data with linear scalability.
+
+ RDDs of Apache spark offers low-level functionality and control Whereas datasets offer higher functionality
 
 ### References
 
-* https://www.educba.com/hbase-vs-cassandra/
-* https://www.linkedin.com/pulse/real-comparison-nosql-databases-hbase-cassandra-mongodb-sahu/
+* https://datascienceplus.com/dataframes-vs-rdds-in-spark-part-1/
 * http://stevekrenzel.com/finding-friends-with-mapreduce
+* https://www.coursera.org/lecture/big-data-analysis/rdd-vs-df-vs-sql-fGalE
