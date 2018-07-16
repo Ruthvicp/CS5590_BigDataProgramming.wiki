@@ -67,6 +67,7 @@ b) Perform certain operation to find insights on the data frame
 c) Comparing  RDD vs Data Frame using queries
 
 ### Approach
+
 **Insights on DataFrame :**
 We load the fifa WorldCupMatches.csv and find the details regarding attendace, summary, semi-final games, 2014 worldcup etc
 
@@ -74,7 +75,9 @@ We load the fifa WorldCupMatches.csv and find the details regarding attendace, s
 We perform similar queries on both of them to find the query and syntax complexity. Also we write sql queries on the spark DataFrame to get the same results
 
 ### Workflow
+
 **Insights on Fifa DataFrame : **
+
 * Creating data frame
 * Changing StructType
 * Performing filter,groupby,crosstab,dropna etc
@@ -83,7 +86,7 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 **RDD vs Data Frame :** 
 
-* 1. Find the host country and the top 10 highest no. of total goals scored
+**1. Find the host country and the top 10 highest no. of total goals scored
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q1.JPG)
 
