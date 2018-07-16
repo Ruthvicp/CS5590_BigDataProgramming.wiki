@@ -60,54 +60,58 @@ Representing the mutual friends problem using the map reduce diagram
 Consider the fifa dataset and perform certain operation and queries on RDD and DataFrame and find the comparison
 
 ### Objectives
-a)Create spark data frame and change the StructType of the columns
+a) Create spark data frame and change the StructType of the columns
 
-b)Perform certain operation to find insights on the data frame
+b) Perform certain operation to find insights on the data frame
 
-c)comparing the RDD vs Data Frame using queries
+c) Comparing  RDD vs Data Frame using queries
 
 ### Approach
+**Insights on DataFrame :**
+We load the fifa WorldCupMatches.csv and find the details regarding attendace, summary, semi-final games, 2014 worldcup etc
+
 **RDD vs DataFrame :** 
 We perform similar queries on both of them to find the query and syntax complexity. Also we write sql queries on the spark DataFrame to get the same results
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/createTable.JPG)
-
-**Hbase :** 
-In Hbase as well, create a similar table to process the Netflix users data.
-
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/createTable.JPG)
-
 ### Workflow
-**Cassandra Queries : **
-* Insert data 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/InsertData.JPG)
+**Insights on Fifa DataFrame : **
+* Creating data frame
+* Changing StructType
+* Performing filter,groupby,crosstab,dropna etc
 
-* Find inactive users
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/inactiveUser.JPG)
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_1_code.JPG)
 
-* Find paid users
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/paidUsers.JPG)
+**RDD vs Data Frame :** 
 
-* Find trial end date of a new user
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Cassandra/trailUser.JPG)
+* 1. Find the host country and the top 10 highest no. of total goals scored
 
-**HBase Queries :** 
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q1.JPG)
 
-* Find trial users
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/trialusers.JPG)
+* 2. Find the year where hosting country = winning country 
+* 3. Find the world cup matches details for the years ending in Zero
 
-* Find users who watched a particular movie on netflix
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/userActivity.JPG)
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q2Q3.JPG)
 
-* Find the region and other personal details of user
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/Hbase/userCountry.JPG)
+* 4. Find the statistics of world cup 2014
+* 5. Find the years, details in which maximun(64) no. of matches were played
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q4Q5.JPG)
 
 ### Datasets & parameters
-
-The input data set for both cassandra and hbase can be found [here (Netflix data)](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Source/netflix.csv)
+The data set can be downloaded from https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
+I have used 1. WorldCupMatches.csv 2. WorldCups.csv
 
 ### Evaluation
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab1/Documents/comparison.JPG)
+The output for the insights on data frame is given below
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_1_2.JPG)
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_3_4_5.JPG)
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_6_7_8.JPG)
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_9.JPG)
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_10.JPG)
 
 ### Conclusion
 Cassandra Key characteristics involve High Availability, Minimal administration and No SPoF (Single Point of Failure) other side HBase is good for faster reading and writing the data with linear scalability.
