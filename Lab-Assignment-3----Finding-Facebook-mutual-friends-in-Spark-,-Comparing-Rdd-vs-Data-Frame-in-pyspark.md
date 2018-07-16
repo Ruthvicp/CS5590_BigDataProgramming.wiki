@@ -137,6 +137,7 @@ I have used 1. WorldCupMatches.csv 2. WorldCups.csv
 
 ### Conclusion
 
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Comparision.JPG)
 
  RDDs of Apache spark offers low-level functionality and control Whereas datasets offer higher functionality
 
