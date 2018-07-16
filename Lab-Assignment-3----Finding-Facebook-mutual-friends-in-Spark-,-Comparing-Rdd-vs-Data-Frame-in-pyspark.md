@@ -68,15 +68,15 @@ c) Comparing  RDD vs Data Frame using queries
 
 ### Approach
 
-**Insights on DataFrame :**
+#### Insights on DataFrame :
 We load the fifa WorldCupMatches.csv and find the details regarding attendace, summary, semi-final games, 2014 worldcup etc
 
-**RDD vs DataFrame :** 
+#### RDD vs DataFrame :
 We perform similar queries on both of them to find the query and syntax complexity. Also we write sql queries on the spark DataFrame to get the same results
 
 ### Workflow
 
-**Insights on Fifa DataFrame : **
+#### Insights on Fifa DataFrame : 
 
 * Creating data frame
 * Changing StructType
@@ -84,19 +84,19 @@ We perform similar queries on both of them to find the query and syntax complexi
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_1_code.JPG)
 
-**RDD vs Data Frame :** 
+#### RDD vs Data Frame :
 
-**1. Find the host country and the top 10 highest no. of total goals scored
+####1. Find the host country and the top 10 highest no. of total goals scored
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q1.JPG)
 
-* 2. Find the year where hosting country = winning country 
-* 3. Find the world cup matches details for the years ending in Zero
+#### 2. Find the year where hosting country = winning country 
+#### 3. Find the world cup matches details for the years ending in Zero
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q2Q3.JPG)
 
-* 4. Find the statistics of world cup 2014
-* 5. Find the years, details in which maximun(64) no. of matches were played
+#### 4. Find the statistics of world cup 2014
+#### 5. Find the years, details in which maximun(64) no. of matches were played
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q4Q5.JPG)
 
@@ -105,7 +105,8 @@ The data set can be downloaded from https://www.kaggle.com/abecklas/fifa-world-c
 I have used 1. WorldCupMatches.csv 2. WorldCups.csv
 
 ### Evaluation
-**The output for the insights on data frame is given below **
+
+####The output for the insights on data frame is given below
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_1_2.JPG)
 
@@ -117,21 +118,21 @@ I have used 1. WorldCupMatches.csv 2. WorldCups.csv
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_10.JPG)
 
-** The output for part 2 - RDD vs DF are given here **
+#### The output for part 2 - RDD vs DF are given here
 
-* 1. Find the host country and the top 10 highest no. of total goals scored
+#### 1. Find the host country and the top 10 highest no. of total goals scored
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q1.JPG)
 
-* 2. Find the year where hosting country = winning country 
+#### 2. Find the year where hosting country = winning country 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q2.JPG)
 
-* 3. Find the world cup matches details for the years ending in Zero
+#### 3. Find the world cup matches details for the years ending in Zero
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q3.JPG)
 
-* 4. Find the statistics of world cup 2014
+#### 4. Find the statistics of world cup 2014
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q4.JPG)
 
-* 5. Find the years, details in which maximun(64) no. of matches were played
+#### 5. Find the years, details in which maximun(64) no. of matches were played
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q5.JPG)
 
 ### Conclusion
