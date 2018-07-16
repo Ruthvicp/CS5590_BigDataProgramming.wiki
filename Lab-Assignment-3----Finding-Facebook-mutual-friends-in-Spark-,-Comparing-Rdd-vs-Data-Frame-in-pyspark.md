@@ -102,7 +102,8 @@ The data set can be downloaded from https://www.kaggle.com/abecklas/fifa-world-c
 I have used 1. WorldCupMatches.csv 2. WorldCups.csv
 
 ### Evaluation
-The output for the insights on data frame is given below
+**The output for the insights on data frame is given below **
+
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_1_2.JPG)
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_3_4_5.JPG)
@@ -112,6 +113,23 @@ The output for the insights on data frame is given below
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_9.JPG)
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_10.JPG)
+
+** The output for part 2 - RDD vs DF are given here **
+
+* 1. Find the host country and the top 10 highest no. of total goals scored
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q1.JPG)
+
+* 2. Find the year where hosting country = winning country 
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q2.JPG)
+
+* 3. Find the world cup matches details for the years ending in Zero
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q3.JPG)
+
+* 4. Find the statistics of world cup 2014
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q4.JPG)
+
+* 5. Find the years, details in which maximun(64) no. of matches were played
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q5.JPG)
 
 ### Conclusion
 Cassandra Key characteristics involve High Availability, Minimal administration and No SPoF (Single Point of Failure) other side HBase is good for faster reading and writing the data with linear scalability.
