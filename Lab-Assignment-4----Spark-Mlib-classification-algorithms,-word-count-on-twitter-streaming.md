@@ -41,61 +41,75 @@ We create a vector assembler on input data columns "label (Height)" and "Distanc
 
 For the same data set and columns we perform naive bayes to find the prediction for absenteeism at work
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab3/Documentation/NB_code.JPG)
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/NB_code.JPG)
 
-Create a reducer class where the data is grouped based on the key values (A,B) or (B,C) and their list of friends as produced. Then finally reduced to find the mutual friends of (A,B). 
+#### 3. Random Forest
 
-A main method which acts as a driver to set mapper and reducer class which takes the input and produces the output.
+We use Random forest Classifier for the input columns height and distance and create a vector assembler on this indexed data. 
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/RF_code.JPG)
 
 ### Data set and Parameter
 
 The input file for this can be found at 
-https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab4/Source/Absenteeism_at_work.csv
+https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Source/Absenteeism_at_work.csv
 and also at  https://archive.ics.uci.edu/ml/datasets/Absenteeism+at+work
 
 ### Evaluation
-Map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation
+we compare the results - Accuracy and Error calculated using the above classifier and pick the best possible based on highest accuracy or lowest error
 
 ### Output
-The snapshot for the output is given below
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/MF_Cutput.JPG)
+
+The snapshot for the output for Decision Tree is given below
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/DT_op.JPG)
+
+The snapshot for the output for Naive Bayes is given below
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/NB_op.JPG)
+
+The snapshot for the output for Random Forest is given below
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/RF_op.JPG)
 
 ### conclusion
-Representing the mutual friends problem using the map reduce diagram
-![](https://camo.githubusercontent.com/eda57dee1ff844e17da9277ea7d392574e07ed2e/68747470733a2f2f707265766965772e6962622e636f2f695238726f512f6d61707265647563656469616772616d2e706e67)
+
+Based on the accuracy, for the columns chosen, Decision Tree has the highest accuracy of 95 %
+and the lowest error of 5%. Also the confusion matrix is plotted for all the 3 classifications
+and is shown in the above output images
 
 ***
 
 
-### 2. RDD Vs Data Frame in PySpark
+### 2. Word count on Twitter streaming data
 
 ### Introduction
-Consider the fifa dataset and perform certain operation and queries on RDD and DataFrame and find the comparison
+
+We create a streaming context on a host and bind it to an available port and send the streaming context on it.
+Once the receiver starts listening to the same port, then the data is sent across. On this data we perform the
+word count to get the results.
 
 ### Objectives
-a) Create spark data frame and change the StructType of the columns
 
-b) Perform certain operation to find insights on the data frame
+a) Create a twitter streaming class to connect to twitter using the auth credentials
 
-c) Comparing  RDD vs Data Frame using queries
+b) Create a listening class to bind onto same host and port
+
+c) Perform the word count on it
 
 ### Approach
 
-#### Insights on DataFrame :
-We load the fifa WorldCupMatches.csv and find the details regarding attendace, summary, semi-final games, 2014 worldcup etc
+Binding a stream using " s.bind((host, port))". Establish the connection "c, addr = s.accept() ". Now send the data
+as in "sendData(c)".
 
-#### RDD vs DataFrame :
-We perform similar queries on both of them to find the query and syntax complexity. Also we write sql queries on the spark DataFrame to get the same results
+Inside on_Data() :  separate the twitter text and encode them before sending - self.client_socket.send(msg['text'].encode('utf-8'))
 
 ### Workflow
 
-#### Insights on Fifa DataFrame : 
+#### Twitter Streaming class 
 
-* Creating data frame
-* Changing StructType
-* Performing filter,groupby,crosstab,dropna etc
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/TS_code.JPG)
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_1_code.JPG)
+#### Listening class and then the word count
+
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/WC_code.JPG)
 
 #### RDD vs Data Frame :
 
