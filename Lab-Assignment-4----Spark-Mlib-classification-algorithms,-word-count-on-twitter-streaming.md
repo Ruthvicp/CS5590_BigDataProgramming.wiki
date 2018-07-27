@@ -60,7 +60,7 @@ we compare the results - Accuracy and Error calculated using the above classifie
 
 ### Output
 
-The snapshot for the output for *Decision* Tree is given below
+The snapshot for the output for **Decision Tree** is given below
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/DT_op.JPG)
 
