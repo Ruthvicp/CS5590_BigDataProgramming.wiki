@@ -64,11 +64,11 @@ The snapshot for the output for **Decision Tree** is given below
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/DT_op.JPG)
 
-The snapshot for the output for Naive Bayes is given below
+The snapshot for the output for **Naive Bayes** is given below
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/NB_op.JPG)
 
-The snapshot for the output for Random Forest is given below
+The snapshot for the output for **Random Forest** is given below
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/RF_op.JPG)
 
@@ -114,65 +114,50 @@ Inside on_Data() :  separate the twitter text and encode them before sending - s
 
 ![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/WC_code.JPG)
 
-#### RDD vs Data Frame :
-
-####1. Find the host country and the top 10 highest no. of total goals scored
-
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q1.JPG)
-
-#### 2. Find the year where hosting country = winning country 
-#### 3. Find the world cup matches details for the years ending in Zero
-
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q2Q3.JPG)
-
-#### 4. Find the statistics of world cup 2014
-#### 5. Find the years, details in which maximun(64) no. of matches were played
-
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Fifa_2_Q4Q5.JPG)
-
 ### Datasets & parameters
-The data set can be downloaded from https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
-I have used 1. WorldCupMatches.csv 2. WorldCups.csv
+
+Set the authentication credentials given below
+
+* consumer_key
+* consumer_secret
+* access_token
+* access_secret
+
+auth = OAuthHandler(consumer_key, consumer_secret)
+auth.set_access_token(access_token, access_secret)
+
+in send_data() : 
+type the below code to get twitter streams. I have filtered the tweets based on 'fifa'
+auth = OAuthHandler(consumer_key, consumer_secret)
+    auth.set_access_token(access_token, access_secret)
+
+    twitter_stream = Stream(auth, TweetsListener(c_socket))
+    twitter_stream.filter(track=['fifa'])
 
 ### Evaluation
 
-####The output for the insights on data frame is given below
+To get proper word count results, enocode on sending side and decode the data on the receiving end.
+Set the window size and reduce the streaming context duration to have the word count done as 
+fast as possible
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_1_2.JPG)
+### Output
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_3_4_5.JPG)
+screen shot on running the twitter streaming class : 
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_6_7_8.JPG)
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/tweetStream_op.JPG)
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_9.JPG)
+screen shot of the word count output on the tweets is : 
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_10.JPG)
-
-#### The output for part 2 - RDD vs DF are given here
-
-#### 1. Find the host country and the top 10 highest no. of total goals scored
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q1.JPG)
-
-#### 2. Find the year where hosting country = winning country 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q2.JPG)
-
-#### 3. Find the world cup matches details for the years ending in Zero
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q3.JPG)
-
-#### 4. Find the statistics of world cup 2014
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q4.JPG)
-
-#### 5. Find the years, details in which maximun(64) no. of matches were played
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Output_2_Q5.JPG)
+![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/raw/master/Lab/Lab4/Documentation/WC_op.JPG)
 
 ### Conclusion
 
-![](https://github.com/Ruthvicp/CS5590_BigDataProgramming/blob/master/Lab/Lab3/Documentation/Comparision.JPG)
-
- RDDs of Apache spark offers low-level functionality and control Whereas datasets offer higher functionality
+The word count for the fifa tweets is done using the twitter streams by creating a streaming context in spark.
+We have done word count on 7237 tweets in 3 minutes of duration.
 
 ### References
 
-* https://datascienceplus.com/dataframes-vs-rdds-in-spark-part-1/
-* http://stevekrenzel.com/finding-friends-with-mapreduce
-* https://www.coursera.org/lecture/big-data-analysis/rdd-vs-df-vs-sql-fGalE
+* https://spark.apache.org/docs/latest/ml-decision-tree.html
+* https://spark.apache.org/docs/2.2.0/mllib-naive-bayes.html
+* https://weiminwang.blog/2016/06/09/pyspark-tutorial-building-a-random-forest-binary-classifier-on-unbalanced-dataset/
+* https://stackoverflow.com/questions/43872281/pyspark-find-number-of-tweets-that-contain-a-word-hashtag
